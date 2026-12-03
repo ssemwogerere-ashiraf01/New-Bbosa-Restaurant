@@ -1,0 +1,333 @@
+/* =============================================
+   New Bbosa Restaurant – Shared Stylesheet
+   Colour theme: warm brown, tomato red, cream, green
+   ============================================= */
+
+:root {
+  --brown: #4a2c1d;
+  --tomato: #b83b1e;
+  --cream: #fff6e9;
+  --green: #2f6b3a;
+  --light-green: #cfe8c9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  background: var(--cream);
+  color: var(--brown);
+}
+
+/* ---------- Header & Navigation ---------- */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: var(--brown);
+  color: var(--cream);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+nav a {
+  color: var(--cream);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background: var(--tomato);
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+section {
+  margin: 32px 0;
+}
+
+h2 {
+  color: var(--green);
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* ---------- Hero section (Home) ---------- */
+.hero {
+  text-align: center;
+}
+
+.hero a {
+  display: inline-block;
+  margin: 6px;
+  padding: 12px 22px;
+  background: var(--tomato);
+  color: white;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero a:hover {
+  background: #9c2f15;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* ---------- Why choose us cards ---------- */
+.why-us ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.why-us li {
+  flex: 1 1 200px;
+  padding: 16px;
+  background: white;
+  border-left: 6px solid var(--green);
+  border-radius: 8px;
+}
+
+/* ---------- Food gallery ---------- */
+.meals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.meals h2 {
+  width: 100%;
+  margin: 0 0 8px;
+}
+
+.meals img {
+  flex: 1 1 260px;
+  min-width: 0;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* ---------- Forms & buttons ---------- */
+input,
+button,
+select,
+textarea {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  cursor: pointer;
+  background: #eee;
+  border: 1px solid #bbb;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+/* Budget filter area */
+.budget {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 6px solid var(--green);
+}
+
+.budget label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.budget input {
+  width: 160px;
+  margin-right: 10px;
+}
+
+.budget button {
+  background: var(--tomato);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+}
+
+.budget button:hover {
+  background: #9c2f15;
+}
+
+#result {
+  margin-top: 12px;
+  font-weight: bold;
+  color: var(--green);
+}
+
+/* ---------- Tables ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: var(--brown);
+  color: var(--cream);
+}
+
+/* Budget filter result styles */
+.affordable {
+  background: var(--light-green);
+  font-weight: bold;
+}
+
+.too-costly {
+  color: #999;
+}
+
+/* ---------- WhatsApp order link ---------- */
+#send-order {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 12px 22px;
+  background: var(--tomato);
+  color: white;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#send-order[hidden] {
+  display: none;
+}
+
+#send-order:hover {
+  background: #9c2f15;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 20px 16px;
+  background: var(--brown);
+  color: var(--cream);
+  margin-top: 40px;
+}
+
+footer a {
+  color: var(--cream);
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+/* =============================================
+   MOBILE IMPROVEMENTS
+   ============================================= */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  header h1 {
+    font-size: 1.35rem;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  nav a {
+    flex: 1;
+    text-align: center;
+    padding: 10px 6px;
+    font-size: 0.95rem;
+  }
+
+  .hero a {
+    display: block;
+    margin: 10px auto;
+    max-width: 260px;
+  }
+
+  .meals img {
+    height: 220px;
+    flex: 1 1 100%;
+  }
+
+  .budget input {
+    width: 100%;
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+
+  .budget button {
+    width: 100%;
+  }
+
+  /* Make tables easier to read on small screens */
+  th, td {
+    padding: 10px 8px;
+    font-size: 0.95rem;
+  }
+
+  /* Form fields full width on phone */
+  input[type="text"],
+  input[type="email"],
+  input[type="number"],
+  select,
+  textarea {
+    width: 100%;
+    max-width: 100%;
+  }
+}

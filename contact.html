@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact New Bbosa Restaurant in Nkozi. Call, WhatsApp or send a message.">
+  <title>Contact | New Bbosa Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>New Bbosa Restaurant</h1>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a aria-current="page" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contact us</h2>
+      <p>Call: <a href="tel:+256749590177">0749590177</a></p>
+      <p><a href="https://wa.me/256749590177">Chat on WhatsApp</a></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Nkozi,+Mpigi,+Uganda">See Nkozi on the map</a></p>
+    </section>
+
+    <section>
+      <h2>Send us a message</h2>
+            <https://formspree.io/f/myejgwpn method="POST">
+        <p>
+          <label for="name">Your name</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">Your email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </p>
+        <!-- Optional: redirect after successful submit -->
+        <input type="hidden" name="_next" value="https://new-bbosa-restaurant-nkozi.netlify.app/contact.html">
+        <button type="submit">Send message</button>
+      </form>
+      <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">
+        Note: Replace YOUR_FORM_ID with your real Formspree form ID. 
+        The form only works when the website is hosted online.
+      </p>
+    </section>
+
+    <section>
+      <h2>Order on WhatsApp</h2>
+      <p>
+        <label for="meal">Meal</label><br>
+        <select id="meal">
+          <option value="5000">Matooke and Beans</option>
+          <option value="10000">Rice and Beef</option>
+          <option value="15000">Chips and Chicken</option>
+          <option value="10000">Beef Pilau</option>
+          <option value="12000">Fish and Rice</option>
+          <option value="7000">Chips and Sausage</option>
+          <option value="4000">Rolex</option>
+          <option value="5000">Chapati and Eggs</option>
+          <option value="4000">Posho and Beans</option>
+          <option value="9000">Spaghetti and Beef</option>
+        </select>
+      </p>
+      <p>
+        <label for="plates">Number of plates</label><br>
+        <input type="number" id="plates" min="1" value="1">
+      </p>
+      <button type="button" id="order">Prepare my order</button>
+      <p id="summary" aria-live="polite"></p>
+      <a id="send-order" href="https://wa.me/256749590177" hidden>Send order on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Nkozi, Mpigi District | Open 7:00am to 10:00pm</p>
+    <p>Call: <a href="tel:+256749590177">0749590177</a></p>
+    <p>Developed by Nakalyango Angel | Reg. No: 2026-B221-12835</p>
+  </footer>
+  <script src="contact.js"></script>
+</body>
+</html>
