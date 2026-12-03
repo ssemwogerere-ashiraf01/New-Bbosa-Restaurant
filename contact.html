@@ -26,32 +26,26 @@
       <p><a href="https://www.google.com/maps/search/?api=1&query=Nkozi,+Mpigi,+Uganda">See Nkozi on the map</a></p>
     </section>
 
-    <section>
+    <section class="form-card">
       <h2>Send us a message</h2>
-            <https://formspree.io/f/myejgwpn method="POST">
+      <form action="https://formspree.io/f/myejgwpn" method="POST">
         <p>
           <label for="name">Your name</label><br>
-          <input type="text" id="name" name="name" required>
+          <input type="text" id="name" name="name" autocomplete="name" required>
         </p>
         <p>
           <label for="email">Your email</label><br>
-          <input type="email" id="email" name="email" required>
+          <input type="email" id="email" name="email" autocomplete="email" required>
         </p>
         <p>
           <label for="message">Message</label><br>
           <textarea id="message" name="message" rows="5" required></textarea>
         </p>
-        <!-- Optional: redirect after successful submit -->
-        <input type="hidden" name="_next" value="https://new-bbosa-restaurant-nkozi.netlify.app/contact.html">
-        <button type="submit">Send message</button>
+        <button type="submit" class="primary-btn">Send message</button>
       </form>
-      <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">
-        Note: Replace YOUR_FORM_ID with your real Formspree form ID. 
-        The form only works when the website is hosted online.
-      </p>
     </section>
 
-    <section>
+    <section class="form-card">
       <h2>Order on WhatsApp</h2>
       <p>
         <label for="meal">Meal</label><br>
@@ -72,7 +66,7 @@
         <label for="plates">Number of plates</label><br>
         <input type="number" id="plates" min="1" value="1">
       </p>
-      <button type="button" id="order">Prepare my order</button>
+      <button type="button" id="order" class="primary-btn">Prepare my order</button>
       <p id="summary" aria-live="polite"></p>
       <a id="send-order" href="https://wa.me/256749590177" hidden>Send order on WhatsApp</a>
     </section>

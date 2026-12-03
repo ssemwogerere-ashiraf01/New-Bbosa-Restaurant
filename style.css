@@ -199,6 +199,43 @@ button:hover {
   color: var(--green);
 }
 
+/* Contact form and order cards */
+.form-card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  border-left: 6px solid var(--green);
+  margin-bottom: 28px;
+}
+
+.form-card label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 4px;
+}
+
+.primary-btn {
+  background: var(--tomato);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #9c2f15;
+}
+
 /* ---------- Tables ---------- */
 table {
   width: 100%;
@@ -329,5 +366,15 @@ footer p {
   textarea {
     width: 100%;
     max-width: 100%;
+  }
+
+  .form-card input,
+  .form-card select,
+  .form-card textarea {
+    max-width: 100%;
+  }
+
+  .primary-btn {
+    width: 100%;
   }
 }
